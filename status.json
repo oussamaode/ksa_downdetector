@@ -1,114 +1,114 @@
 {
-  "timestamp": "2026-11-28T17:44:37.499659+00:00",
+  "timestamp": "2026-11-28T22:58:51.416863+00:00",
   "total_platforms": 29,
   "platforms": {
-    "tamara": {
-      "status": "ONLINE",
-      "response_time": 0.118
-    },
     "gov_sa": {
       "status": "ONLINE",
-      "response_time": 0.206
+      "response_time": 0.13
+    },
+    "tamara": {
+      "status": "ONLINE",
+      "response_time": 0.154
     },
     "salla": {
       "status": "ONLINE",
-      "response_time": 0.044
-    },
-    "tabby": {
-      "status": "ONLINE",
-      "response_time": 0.514
+      "response_time": 0.097
     },
     "zid": {
       "status": "ONLINE",
-      "response_time": 0.72
+      "response_time": 1.261
     },
-    "amazon_sa": {
+    "tabby": {
       "status": "ONLINE",
-      "response_time": 0.611
+      "response_time": 1.528
     },
     "tawakkalna": {
       "status": "ONLINE",
-      "response_time": 1.474
-    },
-    "jarir": {
-      "status": "ONLINE",
-      "response_time": 0.291
-    },
-    "haraj": {
-      "status": "ONLINE",
-      "response_time": 0.667
-    },
-    "jahez": {
-      "status": "ONLINE",
-      "response_time": 0.054
-    },
-    "hungerstation": {
-      "status": "ONLINE",
-      "response_time": 0.055
-    },
-    "alrajhi": {
-      "status": "ONLINE",
-      "response_time": 2.08
-    },
-    "stc_bank": {
-      "status": "ONLINE",
-      "response_time": 2.083
+      "response_time": 1.8
     },
     "moe": {
       "status": "ONLINE",
-      "response_time": 2.261
+      "response_time": 1.851
+    },
+    "jarir": {
+      "status": "ONLINE",
+      "response_time": 0.255
+    },
+    "alrajhi": {
+      "status": "ONLINE",
+      "response_time": 2.302
+    },
+    "jahez": {
+      "status": "ONLINE",
+      "response_time": 0.109
+    },
+    "stc_bank": {
+      "status": "ONLINE",
+      "response_time": 2.564
+    },
+    "hungerstation": {
+      "status": "ONLINE",
+      "response_time": 0.153
     },
     "nahdi": {
       "status": "ONLINE",
-      "response_time": 0.738
+      "response_time": 0.49
     },
-    "zain": {
+    "amazon_sa": {
       "status": "ONLINE",
-      "response_time": 0.299
+      "response_time": 1.176
+    },
+    "haraj": {
+      "status": "ONLINE",
+      "response_time": 1.205
     },
     "najiz": {
       "status": "ONLINE",
-      "response_time": 2.619
+      "response_time": 3.129
     },
-    "x": {
+    "zain": {
       "status": "ONLINE",
-      "response_time": 0.134
+      "response_time": 0.54
     },
     "google_sa": {
       "status": "ONLINE",
-      "response_time": 0.351
+      "response_time": 0.328
     },
-    "youtube": {
+    "x": {
       "status": "ONLINE",
-      "response_time": 0.301
-    },
-    "linkedin": {
-      "status": "ONLINE",
-      "response_time": 0.152
-    },
-    "whatsapp": {
-      "status": "ONLINE",
-      "response_time": 0.422
-    },
-    "snb": {
-      "status": "ONLINE",
-      "response_time": 3.234
-    },
-    "careem": {
-      "status": "ONLINE",
-      "response_time": 1.32
-    },
-    "stc": {
-      "status": "ONLINE",
-      "response_time": 1.31
-    },
-    "mobily": {
-      "status": "ONLINE",
-      "response_time": 3.345
+      "response_time": 0.112
     },
     "absher": {
       "status": "ONLINE",
-      "response_time": 6.981
+      "response_time": 3.449
+    },
+    "youtube": {
+      "status": "ONLINE",
+      "response_time": 0.339
+    },
+    "snb": {
+      "status": "ONLINE",
+      "response_time": 3.664
+    },
+    "linkedin": {
+      "status": "ONLINE",
+      "response_time": 0.665
+    },
+    "whatsapp": {
+      "status": "ONLINE",
+      "response_time": 0.918
+    },
+    "stc": {
+      "status": "ONLINE",
+      "response_time": 1.721
+    },
+    "careem": {
+      "status": "ONLINE",
+      "response_time": 1.727
+    },
+    "mobily": {
+      "status": "ONLINE",
+      "response_time": 2.708
     },
     "nafath": {
       "status": "OFFLINE",
