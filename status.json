@@ -1,118 +1,118 @@
 {
-  "timestamp": "2026-12-09T13:45:55.558608+00:00",
+  "timestamp": "2026-12-10T04:43:34.022196+00:00",
   "total_platforms": 29,
   "platforms": {
     "gov_sa": {
       "status": "ONLINE",
-      "response_time": 0.096
+      "response_time": 0.039
     },
     "tamara": {
       "status": "ONLINE",
-      "response_time": 0.204
+      "response_time": 0.117
     },
     "salla": {
       "status": "ONLINE",
-      "response_time": 0.123
+      "response_time": 0.083
     },
     "tabby": {
       "status": "ONLINE",
-      "response_time": 1.19
-    },
-    "moe": {
-      "status": "ONLINE",
-      "response_time": 1.346
+      "response_time": 0.597
     },
     "zid": {
       "status": "ONLINE",
-      "response_time": 1.056
-    },
-    "alrajhi": {
-      "status": "ONLINE",
-      "response_time": 1.535
-    },
-    "jarir": {
-      "status": "ONLINE",
-      "response_time": 0.353
-    },
-    "stc_bank": {
-      "status": "ONLINE",
-      "response_time": 1.985
-    },
-    "jahez": {
-      "status": "ONLINE",
-      "response_time": 0.063
-    },
-    "haraj": {
-      "status": "ONLINE",
-      "response_time": 0.769
-    },
-    "absher": {
-      "status": "ONLINE",
-      "response_time": 2.322
-    },
-    "hungerstation": {
-      "status": "ONLINE",
-      "response_time": 0.408
+      "response_time": 0.906
     },
     "amazon_sa": {
       "status": "ONLINE",
-      "response_time": 1.223
+      "response_time": 0.583
     },
-    "nahdi": {
+    "moe": {
       "status": "ONLINE",
-      "response_time": 0.876
+      "response_time": 1.434
     },
-    "zain": {
+    "alrajhi": {
       "status": "ONLINE",
-      "response_time": 0.375
+      "response_time": 1.606
     },
-    "najiz": {
+    "jarir": {
       "status": "ONLINE",
-      "response_time": 3.142
+      "response_time": 0.243
     },
-    "youtube": {
+    "jahez": {
       "status": "ONLINE",
-      "response_time": 0.416
-    },
-    "x": {
-      "status": "ONLINE",
-      "response_time": 0.247
-    },
-    "google_sa": {
-      "status": "ONLINE",
-      "response_time": 0.653
-    },
-    "stc": {
-      "status": "ONLINE",
-      "response_time": 1.282
-    },
-    "linkedin": {
-      "status": "ONLINE",
-      "response_time": 0.334
-    },
-    "whatsapp": {
-      "status": "ONLINE",
-      "response_time": 0.423
+      "response_time": 0.033
     },
     "tawakkalna": {
       "status": "ONLINE",
-      "response_time": 3.787
+      "response_time": 1.811
     },
-    "nafath": {
+    "stc_bank": {
       "status": "ONLINE",
-      "response_time": 3.796
+      "response_time": 1.809
     },
-    "snb": {
+    "hungerstation": {
       "status": "ONLINE",
-      "response_time": 3.848
+      "response_time": 0.183
+    },
+    "absher": {
+      "status": "ONLINE",
+      "response_time": 2.457
+    },
+    "nahdi": {
+      "status": "ONLINE",
+      "response_time": 0.857
+    },
+    "haraj": {
+      "status": "ONLINE",
+      "response_time": 1.318
+    },
+    "google_sa": {
+      "status": "ONLINE",
+      "response_time": 0.235
+    },
+    "najiz": {
+      "status": "ONLINE",
+      "response_time": 2.72
+    },
+    "zain": {
+      "status": "ONLINE",
+      "response_time": 0.351
+    },
+    "x": {
+      "status": "ONLINE",
+      "response_time": 0.118
+    },
+    "stc": {
+      "status": "ONLINE",
+      "response_time": 1.017
+    },
+    "youtube": {
+      "status": "ONLINE",
+      "response_time": 0.289
     },
     "careem": {
       "status": "ONLINE",
-      "response_time": 2.018
+      "response_time": 1.16
+    },
+    "linkedin": {
+      "status": "ONLINE",
+      "response_time": 0.194
+    },
+    "whatsapp": {
+      "status": "ONLINE",
+      "response_time": 0.577
+    },
+    "nafath": {
+      "status": "ONLINE",
+      "response_time": 3.405
+    },
+    "snb": {
+      "status": "ONLINE",
+      "response_time": 3.398
     },
     "mobily": {
       "status": "ONLINE",
-      "response_time": 2.741
+      "response_time": 2.217
     },
     "noon": {
       "status": "OFFLINE",
