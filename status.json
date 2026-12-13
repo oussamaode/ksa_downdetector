@@ -1,120 +1,120 @@
 {
-  "timestamp": "2026-12-12T18:59:35.925825+00:00",
+  "timestamp": "2026-12-13T07:56:33.616627+00:00",
   "total_platforms": 29,
   "platforms": {
-    "gov_sa": {
-      "status": "ONLINE",
-      "response_time": 0.056
-    },
     "tamara": {
       "status": "ONLINE",
-      "response_time": 0.12
+      "response_time": 0.141
+    },
+    "gov_sa": {
+      "status": "ONLINE",
+      "response_time": 0.27
     },
     "salla": {
       "status": "ONLINE",
-      "response_time": 0.114
+      "response_time": 0.109
     },
     "tabby": {
       "status": "ONLINE",
-      "response_time": 0.783
-    },
-    "zid": {
-      "status": "ONLINE",
-      "response_time": 0.632
-    },
-    "noon": {
-      "status": "ONLINE",
-      "response_time": 0.158
-    },
-    "moe": {
-      "status": "ONLINE",
-      "response_time": 1.253
-    },
-    "jarir": {
-      "status": "ONLINE",
-      "response_time": 0.255
+      "response_time": 0.736
     },
     "amazon_sa": {
       "status": "ONLINE",
-      "response_time": 0.69
-    },
-    "jahez": {
-      "status": "ONLINE",
-      "response_time": 0.069
-    },
-    "hungerstation": {
-      "status": "ONLINE",
-      "response_time": 0.079
-    },
-    "alrajhi": {
-      "status": "ONLINE",
-      "response_time": 1.851
-    },
-    "stc_bank": {
-      "status": "ONLINE",
-      "response_time": 2.064
+      "response_time": 0.607
     },
     "tawakkalna": {
       "status": "ONLINE",
-      "response_time": 2.082
+      "response_time": 1.604
     },
-    "nahdi": {
+    "zid": {
       "status": "ONLINE",
-      "response_time": 0.737
+      "response_time": 1.282
     },
-    "zain": {
+    "moe": {
       "status": "ONLINE",
-      "response_time": 0.386
+      "response_time": 1.831
     },
-    "youtube": {
+    "jarir": {
       "status": "ONLINE",
-      "response_time": 0.294
+      "response_time": 0.211
     },
-    "google_sa": {
+    "jahez": {
       "status": "ONLINE",
-      "response_time": 0.533
+      "response_time": 0.113
     },
-    "x": {
+    "hungerstation": {
       "status": "ONLINE",
-      "response_time": 0.119
+      "response_time": 0.117
     },
-    "careem": {
+    "alrajhi": {
       "status": "ONLINE",
-      "response_time": 1.361
+      "response_time": 2.353
     },
-    "linkedin": {
+    "stc_bank": {
       "status": "ONLINE",
-      "response_time": 0.167
-    },
-    "stc": {
-      "status": "ONLINE",
-      "response_time": 1.306
-    },
-    "absher": {
-      "status": "ONLINE",
-      "response_time": 3.187
-    },
-    "whatsapp": {
-      "status": "ONLINE",
-      "response_time": 0.469
+      "response_time": 2.691
     },
     "haraj": {
       "status": "ONLINE",
-      "response_time": 2.42
+      "response_time": 1.126
+    },
+    "nahdi": {
+      "status": "ONLINE",
+      "response_time": 1.077
+    },
+    "zain": {
+      "status": "ONLINE",
+      "response_time": 0.501
+    },
+    "absher": {
+      "status": "ONLINE",
+      "response_time": 3.288
+    },
+    "x": {
+      "status": "ONLINE",
+      "response_time": 0.123
+    },
+    "careem": {
+      "status": "ONLINE",
+      "response_time": 1.488
+    },
+    "google_sa": {
+      "status": "ONLINE",
+      "response_time": 0.717
+    },
+    "youtube": {
+      "status": "ONLINE",
+      "response_time": 0.398
+    },
+    "linkedin": {
+      "status": "ONLINE",
+      "response_time": 0.179
+    },
+    "whatsapp": {
+      "status": "ONLINE",
+      "response_time": 0.782
     },
     "snb": {
       "status": "ONLINE",
-      "response_time": 3.581
-    },
-    "mobily": {
-      "status": "ONLINE",
-      "response_time": 2.273
+      "response_time": 4.207
     },
     "nafath": {
       "status": "ONLINE",
-      "response_time": 6.815
+      "response_time": 4.82
+    },
+    "stc": {
+      "status": "ONLINE",
+      "response_time": 2.882
+    },
+    "mobily": {
+      "status": "ONLINE",
+      "response_time": 3.548
     },
     "najiz": {
+      "status": "OFFLINE",
+      "response_time": null
+    },
+    "noon": {
       "status": "OFFLINE",
       "response_time": null
     }
